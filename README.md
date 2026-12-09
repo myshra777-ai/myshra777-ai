@@ -1,8 +1,8 @@
 <div align="center">
 
-# Rohit Mishra
+![Rohit Mishra — Founder and systems builder](assets/profile-hero.svg)
 
-**Founder & Systems Builder — Garuda**
+**Founder of Garuda · Independent systems builder**
 
 *Building infrastructure for a world where humans and AI agents engineer software together.*
 
@@ -18,7 +18,9 @@ AI can generate code. Static analyzers can detect violations. Observability plat
 
 I'm building Garuda to address that gap.
 
-## 01 — Garuda
+## 01 / Selected projects
+
+### Garuda — Flagship infrastructure
 
 **Software Intelligence & Change Control**
 
@@ -36,11 +38,19 @@ One foundation. Three complementary systems. Model-independent by design.
 
 [Explore Garuda →](https://github.com/myshra777-ai/garuda)
 
-## 02 — Engineering evidence
+### Aether 2.0 — Additional project
+
+A separate project in my engineering portfolio, currently maintained in a private repository. Technical details will be shared when they are ready for public release.
+
+---
+
+## 02 / Engineering evidence
 
 Infrastructure should earn trust through reproducible evidence, not promises.
 
 ### December 2026 — Interim research results
+
+![12 repositories, 13.4 million corpus lines, 1.01 million graph edges, 108 of 108 repeatable builds](assets/benchmark-strip.svg)
 
 | Metric | Reported result |
 | :--- | ---: |
@@ -58,7 +68,7 @@ Research includes comparative testing, negative controls, regression resistance,
 
 **Current research campaign:** Architecture audits across 26 repositories, reproducible reports and proposed upstream open-source contributions. This campaign is ongoing.
 
-## 03 — What I believe
+## 03 / What I believe
 
 - Intelligence without verification is insufficient.
 - Software should understand the consequences of its own evolution.
@@ -67,9 +77,13 @@ Research includes comparative testing, negative controls, regression resistance,
 - Engineering failures are research findings, not inconvenient statistics.
 - The strongest systems are built by actively challenging their assumptions.
 
-## 04 — How I build
+## 04 / How I build
 
-**Hypothesize → Implement → Break → Measure → Correct → Retest → Publish**
+```mermaid
+flowchart LR
+ H[Hypothesize] --> I[Implement] --> B[Break] --> M[Measure] --> C[Correct] --> R[Retest] --> P[Publish]
+ R -->|New findings| H
+```
 
 I call this the complete-circle engineering strategy.
 
@@ -77,7 +91,7 @@ Rather than optimizing exclusively for favourable benchmarks, I deliberately tes
 
 The objective is not to win a benchmark. The objective is to build something that withstands scrutiny — and improves when it doesn't.
 
-## 05 — Areas of work
+## 05 / Areas of work
 
 - Distributed systems and deterministic computation
 - Software architecture and dependency intelligence
@@ -88,7 +102,7 @@ The objective is not to win a benchmark. The objective is to build something tha
 - Cloud infrastructure intelligence
 - Applied software engineering research
 
-## 06 — Background
+## 06 / Background
 
 My background spans computer science, information technology, military science and strategic operations.
 
@@ -96,7 +110,7 @@ I approach engineering as a combination of systems thinking, experimentation, op
 
 Currently building Garuda and exploring the foundations of a new category of software infrastructure.
 
-## 07 — Open research & collaboration
+## 07 / Open research & collaboration
 
 I'm interested in working with engineering teams managing complex software systems, open-source maintainers, AI infrastructure researchers, early design partners and investors interested in foundational engineering infrastructure.
 
