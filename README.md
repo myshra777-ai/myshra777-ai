@@ -2,121 +2,93 @@
 
 ![Rohit Mishra — Founder and systems builder](assets/profile-hero.svg)
 
-**Founder of Garuda · Independent systems builder**
+**Founder of Garuda · Data engineer · Independent systems builder**
 
-*Building infrastructure for a world where humans and AI agents engineer software together.*
+I build infrastructure that helps humans and AI agents understand, change and verify software — without losing the knowledge they worked to acquire.
 
-[Website](https://getgaruda.in) · [Garuda Open Source](https://github.com/myshra777-ai/garuda) · [Contact](mailto:myshra777@gmail.com)
+[**Garuda**](https://getgaruda.in/) · [**Open source**](https://github.com/myshra777-ai/garuda) · [**LinkedIn**](https://www.linkedin.com/in/rohit-mishra-73714016b/) · [**Email**](mailto:myshra777@gmail.com)
 
 </div>
 
 ---
 
-## Building software that remembers why.
+## What I'm building
 
-AI can generate code. Static analyzers can detect violations. Observability platforms can explain runtime behaviour. Yet understanding the consequences of change across an entire engineering system remains difficult.
+### [Garuda — Software that remembers why.](https://github.com/myshra777-ai/garuda)
 
-I'm building Garuda to address that gap.
+**Don't guess. Verify the code you and your AI write.**
 
-## 01 / Selected projects
+An AI can write a change in seconds. The harder question is what that change affects, whether it respects the team's architecture and how the next engineer or AI agent will know what happened.
 
-### Garuda — Flagship infrastructure
+Garuda connects source code, engineering documents, runtime evidence and AI agents. Its deterministic Engine checks supported changes against code and policy, exposes evidence gaps and records tamper-evident receipts for supported checks.
 
-**Software Intelligence & Change Control**
+> **Understand the system → Brief the agent → Verify the change → Record the evidence → Resume with context.**
 
-Garuda connects code, cloud infrastructure, engineering knowledge and organizational policies into a persistent, governed understanding of software systems.
+| System | What it does | Where it stands |
+| :--- | :--- | :--- |
+| [**Garuda Engine**](https://github.com/myshra777-ai/garuda) | Dependency graphs, blast radius, policy checks, MCP tools, PR change briefs and evidence receipts | **Open source** · [v2.1.0](https://github.com/myshra777-ai/garuda/releases/tag/v2.1.0) |
+| **Garuda Teams** | Organization-level change review, ownership, approvals and evidence | Commercial design-partner track |
+| **Garuda Harness** | Bounded AI-agent execution, verification, recovery and handoff | Commercial development track |
+| **Garuda Knowledge Base** | Living, code-verified institutional memory that belongs to the organization rather than a model provider | Planned · foundations implemented |
 
-Its objective is to make software changes understandable, predictable, verifiable and accountable — regardless of which human or AI agent performs them.
+The Engine works locally without requiring model inference for supported deterministic checks. It is not a replacement for tests or human review. Teams and Harness are under development; the broader Knowledge Base is a planned product.
 
-| System | Responsibility |
-| :--- | :--- |
-| Garuda Engine | Deterministic software intelligence and dependency analysis |
-| Garuda Teams | Organizational governance and change control |
-| Garuda Harness | Governed AI-agent execution and verification |
+**Change your model. Keep your knowledge.** Compatible assistants can already recover authorized checkpoints in a shared workspace. My longer-term goal is to let different assistants resume engineering work using reliable, portable knowledge of what was built, why, and what remains unverified.
 
-One foundation. Three complementary systems. Model-independent by design.
+[Quick start](https://github.com/myshra777-ai/garuda/blob/main/QUICKSTART.md) · [Architecture](https://github.com/myshra777-ai/garuda/blob/main/docs/ARCHITECTURE.md) · [Public roadmap](https://github.com/myshra777-ai/garuda/blob/main/ROADMAP.md) · [Limitations](https://github.com/myshra777-ai/garuda/blob/main/docs/LIMITATIONS.md)
 
-[Explore Garuda →](https://github.com/myshra777-ai/garuda)
+## Engineering evidence
 
-### Aether 2.0 — Additional project
+I prefer to show what a system can do, how we tested it and where it failed.
 
-A separate project in my engineering portfolio, currently maintained in a private repository. Technical details will be shared when they are ready for public release.
+### December 2026 research programme
 
----
-
-## 02 / Engineering evidence
-
-Infrastructure should earn trust through reproducible evidence, not promises.
-
-### December 2026 — Interim research results
-
-![12 repositories, 13.4 million corpus lines, 1.01 million graph edges, 108 of 108 repeatable builds](assets/benchmark-strip.svg)
-
-| Metric | Reported result |
+| Research measurement | Recorded result |
 | :--- | ---: |
-| Production repositories benchmarked | 12 |
-| Lines of code in benchmark corpus | 13.4 million |
-| Deterministic graph edges | 1,014,304 |
-| Repeatable graph builds | 108/108 |
-| Selected rule detection benchmark | 130/130 |
-| Automated Go test functions | 451 |
-| GitHub Actions job runs | 1,307 |
+| Repositories evaluated | **30** |
+| External tools evaluated across applicable tasks | **8** |
+| Local deterministic trials | **567** |
+| Matching normalized graph fingerprints | **90/90** |
+| Recorded graph relationships across the frozen corpus | **1,309,223** |
+| Complete analysis flags | **20/30** |
 
-These are founder-reported, scoped interim results, not universal accuracy guarantees or independent certification. See the [project](https://github.com/myshra777-ai/garuda) for source and available evidence.
+These are maintainer-led, scoped research results from the [December evidence register](https://github.com/myshra777-ai/garuda/blob/main/docs/benchmarks/DECEMBER_2026_UPDATE.md), with a December 11 evidence cutoff. Repeatability does not imply completeness or correctness; these are not independent certification, release-binary measurements or a universal tool ranking.
 
-Research includes comparative testing, negative controls, regression resistance, architectural policy enforcement and cross-model verification.
+### From benchmarks to real codebase audits
 
-**Current research campaign:** Architecture audits across 26 repositories, reproducible reports and proposed upstream open-source contributions. This campaign is ongoing.
+- [**Open-source architecture audit**](https://github.com/myshra777-ai/garuda/blob/main/docs/case-studies/OPEN_SOURCE_AUDIT_2026.md) — mapped 11 codebases (12.76 million source lines) on one laptop; reported dependency hubs, written-rule violations and rules that could not be checked automatically.
+- [**Garuda × cloudflared**](https://github.com/myshra777-ai/garuda-cloudflared-evidence) — public offline evaluation with pinned inputs, synthetic controls, recorded runs and a documented miss in a live-agent candidate. No Cloudflare service was probed, and this is not a Cloudflare endorsement.
+- [**Engine v2.1.0 verification**](https://github.com/myshra777-ai/garuda/blob/main/RELEASE_NOTES.md) — release checks for mixed-language graph analysis, test reporting, schema upgrades and target-specific evaluation. The notes also document remaining limitations.
 
-## 03 / What I believe
+[Reproduce the experiments](https://github.com/myshra777-ai/garuda/blob/main/docs/benchmarks/RESEARCH_RECORD.md) · [Inspect benchmark methodology](https://github.com/myshra777-ai/garuda/blob/main/BENCHMARKS.md) · [Follow engineering progress](https://github.com/myshra777-ai/garuda/blob/main/GARUDA_PROGRESS.md)
 
-- Intelligence without verification is insufficient.
-- Software should understand the consequences of its own evolution.
-- Organizational knowledge should belong to the organization, not its AI vendor.
-- Deterministic evidence and probabilistic reasoning should complement each other.
-- Engineering failures are research findings, not inconvenient statistics.
-- The strongest systems are built by actively challenging their assumptions.
+## Other projects
 
-## 04 / How I build
+| Project | Focus |
+| :--- | :--- |
+| **Aether 2.0** | Independent project in my engineering portfolio. Currently private; technical details will follow when ready. |
+| [**AWS streaming data pipeline**](https://github.com/myshra777-ai/aws-netflix-streaming-pipeline) | Near-real-time, serverless clickstream ingestion and analytics using Firehose, S3, Glue, Spark, Parquet and Athena. |
 
-```mermaid
-flowchart LR
- H[Hypothesize] --> I[Implement] --> B[Break] --> M[Measure] --> C[Correct] --> R[Retest] --> P[Publish]
- R -->|New findings| H
-```
+## About me
 
-I call this the complete-circle engineering strategy.
+My background spans computer science, information technology, military science and strategic operations. I work across the full engineering lifecycle: designing systems, implementing them, deploying them, diagnosing failures and improving reliability.
 
-Rather than optimizing exclusively for favourable benchmarks, I deliberately test systems against competing approaches, adversarial conditions and real production architectures.
+I'm particularly interested in:
 
-The objective is not to win a benchmark. The objective is to build something that withstands scrutiny — and improves when it doesn't.
+- Distributed systems, software architecture and deterministic computation
+- AI infrastructure, agent orchestration and portable engineering memory
+- Data engineering, cloud infrastructure, operational reliability and developer tooling
+- Cryptographic provenance, verifiable evidence and applied software research
 
-## 05 / Areas of work
+I build by questioning assumptions, implementing, breaking, measuring, correcting, retesting and publishing what the evidence actually supports. Failures are research findings, not inconvenient statistics.
 
-- Distributed systems and deterministic computation
-- Software architecture and dependency intelligence
-- AI-agent infrastructure and orchestration
-- Persistent, model-independent organizational memory
-- Engineering governance and policy enforcement
-- Cryptographic provenance and auditability
-- Cloud infrastructure intelligence
-- Applied software engineering research
+## Let's work together
 
-## 06 / Background
+I'm looking to learn from engineers, open-source maintainers, AI infrastructure researchers, early design partners and investors building the next generation of software infrastructure.
 
-My background spans computer science, information technology, military science and strategic operations.
+If your team has a complex codebase, is losing context across AI sessions, or wants to challenge Garuda with a real engineering problem, I'd like to hear from you.
 
-I approach engineering as a combination of systems thinking, experimentation, operational discipline and long-term architectural reasoning.
-
-Currently building Garuda and exploring the foundations of a new category of software infrastructure.
-
-## 07 / Open research & collaboration
-
-I'm interested in working with engineering teams managing complex software systems, open-source maintainers, AI infrastructure researchers, early design partners and investors interested in foundational engineering infrastructure.
-
-If you have a challenging codebase, an overlooked metric or a capability you believe Garuda cannot handle, I'd like to hear from you.
-
-[Explore the project](https://getgaruda.in) · [Inspect the source](https://github.com/myshra777-ai/garuda) · [Get in touch](mailto:myshra777@gmail.com)
+[**Try Garuda**](https://getgaruda.in/) · [**Open an issue**](https://github.com/myshra777-ai/garuda/issues) · [**Talk to me**](mailto:myshra777@gmail.com)
 
 ---
 
@@ -124,6 +96,6 @@ If you have a challenging codebase, an overlooked metric or a capability you bel
 
 **Build deliberately. Test relentlessly. Publish transparently.**
 
-*Garuda — Software that remembers why.*
+*सत्यमेव जयते · Satyamev Jayate · Truth alone triumphs.*
 
 </div>
