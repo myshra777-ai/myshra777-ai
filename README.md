@@ -2,7 +2,9 @@
 
 ![Rohit Mishra — Founder and systems builder](assets/profile-hero.svg)
 
-**Founder of Garuda · Data engineer · Independent systems builder**
+**Founder of Garuda · Data engineer · Systems & AI infrastructure builder**
+
+Go · Python · SQL · AWS · PostgreSQL · Docker · MCP
 
 I build infrastructure that helps humans and AI agents understand, change and verify software — without losing the knowledge they worked to acquire.
 
@@ -37,6 +39,20 @@ The Engine works locally without requiring model inference for supported determi
 
 [Quick start](https://github.com/myshra777-ai/garuda/blob/main/QUICKSTART.md) · [Architecture](https://github.com/myshra777-ai/garuda/blob/main/docs/ARCHITECTURE.md) · [Public roadmap](https://github.com/myshra777-ai/garuda/blob/main/ROADMAP.md) · [Limitations](https://github.com/myshra777-ai/garuda/blob/main/docs/LIMITATIONS.md)
 
+## Engineering stack
+
+Technologies used in my projects, organized by the systems I build.
+
+| Domain | Technologies & engineering tools |
+| :--- | :--- |
+| **Systems & backend** | Go, Python, SQL, REST/HTTP APIs, AST and type analysis, Git, PostgreSQL |
+| **Data engineering** | Apache Spark (AWS Glue), Apache Airflow, pandas, SQLAlchemy, batch and streaming ETL, Parquet |
+| **Cloud & reliability** | AWS Kinesis Data Firehose, S3, Glue, Athena, CloudWatch; Docker, Docker Compose, GitHub Actions, OpenTelemetry |
+| **AI & developer infrastructure** | Model Context Protocol (MCP), Claude Code, Codex and Cursor integrations, agent checkpointing, deterministic policy checks |
+| **Web & tooling** | JavaScript, TypeScript, HTML, CSS, Node.js/npm, VS Code extension development, GitHub Pages |
+
+Explore the source: [Garuda Engine](https://github.com/myshra777-ai/garuda) · [AWS data pipeline](https://github.com/myshra777-ai/aws-netflix-streaming-pipeline) · [Airflow on Docker](https://github.com/myshra777-ai/airflow-docker) · [Garuda website](https://github.com/myshra777-ai/getgaruda)
+
 ## Engineering evidence
 
 I prefer to show what a system can do, how we tested it and where it failed.
@@ -62,12 +78,28 @@ These are maintainer-led, scoped research results from the [December evidence re
 
 [Reproduce the experiments](https://github.com/myshra777-ai/garuda/blob/main/docs/benchmarks/RESEARCH_RECORD.md) · [Inspect benchmark methodology](https://github.com/myshra777-ai/garuda/blob/main/BENCHMARKS.md) · [Follow engineering progress](https://github.com/myshra777-ai/garuda/blob/main/GARUDA_PROGRESS.md)
 
-## Other projects
+## Project portfolio
 
-| Project | Focus |
-| :--- | :--- |
-| **Aether 2.0** | Independent project in my engineering portfolio. Currently private; technical details will follow when ready. |
-| [**AWS streaming data pipeline**](https://github.com/myshra777-ai/aws-netflix-streaming-pipeline) | Near-real-time, serverless clickstream ingestion and analytics using Firehose, S3, Glue, Spark, Parquet and Athena. |
+### Systems, AI infrastructure & research
+
+| Project | Engineering work | Stack / status |
+| :--- | :--- | :--- |
+| [**Garuda Engine**](https://github.com/myshra777-ai/garuda) | Deterministic code intelligence, policy checking, dependency graphs, change-control infrastructure | Go, PostgreSQL, MCP, CI · Open source |
+| **Garuda Teams · Harness · Knowledge Base** | Organizational governance, agent execution and portable engineering memory | Go (Teams), Python (Harness) · Commercial/private development; Knowledge Base planned |
+| **Aether / Aether 2.0** | Independent systems engineering projects; details remain private | Go · Private |
+| [**AI Systems Research Lab**](https://github.com/myshra777-ai/AI-Systems-Research-Lab-monorepo) | First-principles research in AI, distributed systems, data infrastructure and high-assurance architecture | Public research repository |
+| [**Garuda website & product lab**](https://github.com/myshra777-ai/getgaruda) | Interactive product walkthroughs, documentation, state-machine tests and engineering journal | HTML, CSS, JavaScript, Node.js, GitHub Pages |
+
+### Cloud & data engineering
+
+| Project | Engineering work | Stack |
+| :--- | :--- | :--- |
+| [**AWS Netflix-style streaming pipeline**](https://github.com/myshra777-ai/aws-netflix-streaming-pipeline) | Serverless clickstream ingestion, transformation, partitioned data lake and SQL analytics | Firehose, S3, AWS Glue/Spark, Parquet, Athena, CloudWatch |
+| [**Financial analytics ETL**](https://github.com/myshra777-ai/ai-financial-analytics-etl) | Batch processing of synthetic subscription records, data-quality checks and analytics-ready relational tables | Python, pandas, SQLAlchemy, PostgreSQL |
+| [**Airflow on Docker**](https://github.com/myshra777-ai/airflow-docker) | Local orchestration environment with scheduler, metadata database and example DAGs | Python, Apache Airflow, Docker Compose, PostgreSQL |
+| [**People ETL**](https://github.com/myshra777-ai/people-etl) | CSV ingestion, deduplication, data cleaning, database loading and pipeline-run logging | Python, pandas, SQLAlchemy, PostgreSQL |
+
+[**Lakehouse++**](https://github.com/myshra777-ai/lakehouse-plus-plus) — early data-platform exploration; currently a repository scaffold, not a completed implementation.
 
 ## About me
 
@@ -84,7 +116,9 @@ I build by questioning assumptions, implementing, breaking, measuring, correctin
 
 ## Let's work together
 
-I'm looking to learn from engineers, open-source maintainers, AI infrastructure researchers, early design partners and investors building the next generation of software infrastructure.
+**Engineering teams & recruiters:** I'm open to conversations about systems engineering, SRE/DevOps, forward-deployed engineering, data engineering and AI infrastructure roles.
+
+**Founders, investors & design partners:** I'm interested in working with people building foundational engineering infrastructure, testing Garuda on real systems and developing its next generation of capabilities.
 
 If your team has a complex codebase, is losing context across AI sessions, or wants to challenge Garuda with a real engineering problem, I'd like to hear from you.
 
